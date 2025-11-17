@@ -79,6 +79,13 @@ q5_result <- payment_staff[, .(payment_id,
 print("Question 5: Payment details with staff")
 print(head(q5_result, 20)) 
 
+
+
+
+
+
+
+
 # Question 6
 
 rented_films <- unique(merge(rental_dt, inventory_dt, 
