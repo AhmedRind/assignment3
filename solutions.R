@@ -97,6 +97,11 @@ q6_result <- film_dt[!film_id %in% rented_films,
 print("Question 6: Films not rented")
 print(q6_result)
 
+
+
+
+
+
 # Question 7: Plot average rental rate by rating
 library(ggplot2)
 
