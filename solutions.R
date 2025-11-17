@@ -56,6 +56,17 @@ q4_result <- customer_dt[, .(customer_id,
 print("Question 4: Customers and their stores")
 print(q4_result)
 
+
+
+
+
+
+
+
+
+
+
+
 # Question 5
 payment_staff <- merge(payment_dt, staff_dt, 
                        by.x = "staff_id", 
